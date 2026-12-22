@@ -1,3 +1,8 @@
 .DS_Store
 node_modules/
 .claude/
+
+# Build notes, kept local
+/CLAUDE.md
+/EnergyForAI.md
+/Shortcuts.md
