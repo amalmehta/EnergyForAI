@@ -21,7 +21,6 @@ flowchart LR
 - [How to set up, run and use it](docs/INSTRUCTIONS.md)
 - [System design](docs/SYSTEM-DESIGN.md)
 - [What's where](docs/FILE-STRUCTURE.md)
-- [Original brief](EnergyForAI.md)
 
 ## How it was built
 

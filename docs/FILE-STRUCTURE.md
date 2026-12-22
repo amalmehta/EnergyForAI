@@ -19,6 +19,5 @@ EnergyForAI/
 │   ├── FILE-STRUCTURE.md   This file
 │   └── images/             README screenshots (explorer.png, explorer-dark.png, chart.png)
 ├── package.json            npm scripts: test, start
-├── EnergyForAI.md          The original project brief and changelog
 └── README.md               What it is, screenshots, links
 ```
